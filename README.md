@@ -143,7 +143,7 @@ MEPC without EAT lifts Macro-F1 by about 12 points over the conventional MYBully
 ```text
 MYSSP/
 ├── papers/
-│   └── Paper.pdf                 # MSSP 2026 research paper
+│   └── Paper.pdf                 # MYSSP 2026 research paper
 ├── demo/                         # HF-style emotion demo (Firebase: emotion-myssp)
 ├── notebooks/
 │   ├── baselines/
@@ -300,7 +300,7 @@ MEPC notebooks write:
 | `outputs/<run>/` | Metrics, predictions, classification reports, training history |
 | `figures/<run>/` | Plots and confusion matrices |
 
-Reported metrics include accuracy, balanced accuracy, macro-F1, weighted-F1, and per-class precision / recall / F1.
+Reported metrics include balanced accuracy, macro-F1, weighted-F1, and per-class precision / recall / F1.
 
 ## Citation
 
@@ -311,7 +311,7 @@ If you use this repository or paper, please cite:
   title   = {Large Language Models for Emotion Understanding},
   author  = {Chon, Feng Qi and Hong, Li Thon and Tee, Chun Shan},
   year    = {2026},
-  note    = {Malaysia Science Scholar's Programme (MSSP)},
+  note    = {Malaysia Science Scholar's Programme (MYSSP)},
   mentor  = {Tan, Jing Jie}
 }
 ```
